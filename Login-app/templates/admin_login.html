@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Login — MyShop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root{--nav:#0b1220; --accent:#ffb86b; --muted:#61738a}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;background:#f6f8fb;color:#10202b;display:flex;align-items:center;justify-content:center;min-height:100vh}
+    .box{width:100%;max-width:520px;background:#fff;border-radius:14px;padding:28px;box-shadow:0 12px 40px rgba(2,6,23,0.06)}
+    h1{margin:0 0 8px;font-size:22px}
+    p{color:var(--muted);margin:0 0 18px}
+    form{display:flex;flex-direction:column;gap:12px}
+    input{padding:12px 14px;border-radius:10px;border:1px solid #eef2f6}
+    .actions{display:flex;gap:8px;align-items:center}
+    .btn{background:linear-gradient(90deg,var(--accent),#ff9a39);padding:10px 14px;border-radius:10px;border:none;color:#081024;font-weight:700;cursor:pointer}
+    .link{background:#eef2ff;color:#10202b;padding:10px 14px;border-radius:10px;text-decoration:none;display:inline-block}
+    .note{color:#64748b;margin-top:10px;font-size:13px}
+    .flash{padding:10px;border-radius:8px;background:rgba(255,230,180,0.5);margin-bottom:10px}
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Admin sign in</h1>
+    <p>Use your admin credentials to access the dashboard and manage users, messages and products.</p>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        {% for category, message in messages %}
+          <div class="flash">{{ message }}</div>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+
+    <form method="POST" action="{{ url_for('admin_login') }}">
+      <input name="admin_username" placeholder="Admin username">
+      <input name="admin_password" type="password" placeholder="Password">
+      <div class="actions">
+        <button class="btn" type="submit">Sign in</button>
+        <a class="link" href="{{ url_for('index') }}">Back</a>
+      </div>
+    </form>
+
+    <div class="note">Tip: default admin credentials for local testing are <strong>admin/admin123</strong> unless overridden by environment variables.</div>
+  </div>
+</body>
+</html>

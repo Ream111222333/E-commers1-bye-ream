@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Messages</title>
+    <style>
+        table { border-collapse: collapse; width: 60%; margin: auto; }
+        th, td { border: 1px solid #333; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <h2 style="text-align:center;">Messages</h2>
+    <table>
+        <tr>
+            <th>User</th>
+            <th>Message</th>
+            <th>Sent At</th>
+        </tr>
+        {% for msg in messages %}
+        <tr>
+            <td>{{ msg.username }}</td>
+            <td>{{ msg.message }}</td>
+            <td>{{ msg.created_at }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="{{ url_for('send_message') }}" style="margin-left: 20px;">Send New Message</a>
+</body>
+</html>

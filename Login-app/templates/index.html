@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!doctype html>
+  <html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MyShop — Welcome</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+      :root {
+        --bg: #f6f8fb;
+        --nav: #0b1220;
+        --accent: #ffb86b;
+        --muted: #61738a
+      }
+
+      * {
+        box-sizing: border-box
+      }
+
+      body {
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+        margin: 0;
+        background: var(--bg);
+        color: #10202b
+      }
+
+      .container {
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 24px
+      }
+:root {
+      --accent: #4f8ef7;
+      --nav-bg: #0f172a;
+      --nav-text: #cfe4ff;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #f8fafc;
+    }
+
+    header {
+      background: var(--nav-bg);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      padding: 12px 5%;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .container.nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .logo span {
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--accent);
+    }
+
+    nav ul {
+      display: flex;
+      gap: 22px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      color: var(--nav-text);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    nav ul li a:hover {
+      color: var(--accent);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .nav-right input {
+      padding: 8px 36px 8px 12px;
+      border-radius: 999px;
+      border: none;
+      background: #fff;
+      min-width: 220px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .nav-right input:focus {
+      box-shadow: 0 0 0 2px var(--accent);
+    }
+
+    .nav-right i.fa-magnifying-glass {
+      position: relative;
+      left: -34px;
+      color: #94a3b8;
+      cursor: pointer;
+    }
+
+    .nav-right a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+
+    .nav-right a:hover {
+      color: var(--accent);
+    }
+
+    .user-pill {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 8px 12px;
+      border-radius: 999px;
+      color: #e6eef8;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* 🔹 Responsive Navbar (mobile/tablet) */
+    @media (max-width: 768px) {
+      .container.nav {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+      }
+
+      nav ul {
+        justify-content: space-around;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .nav-right {
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .nav-right input {
+        min-width: 100%;
+      }
+    }
+
+      .hero {
+        position: relative;
+        height: 90vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        margin: -24px -24px 0
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.4)
+      }
+
+      .hero-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover
+      }
+
+      .hero-content {
+        position: relative;
+        color: white;
+        text-align: center;
+        max-width: 800px;
+        padding: 0 24px
+      }
+
+      .hero-title {
+        font-size: 48px;
+        margin: 0 0 16px;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3)
+      }
+
+      .hero-desc {
+        font-size: 18px;
+        color: rgba(255, 255, 255, 0.9);
+        margin-bottom: 24px;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3)
+      }
+
+      .btn {
+        background: linear-gradient(90deg, var(--accent), #ff9a39);
+        color: #081024;
+        padding: 14px 28px;
+        border-radius: 10px;
+        font-weight: 700;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-block;
+        transition: transform 0.2s
+      }
+
+      .btn:hover {
+        transform: translateY(-2px)
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 24px;
+        margin-top: 40px
+      }
+
+      .card {
+        background: #fff;
+        border-radius: 16px;
+        padding: 16px;
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+        transition: all 0.3s ease
+      }
+
+      .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 32px rgba(15, 23, 42, 0.1)
+      }
+
+      .card img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+        border-radius: 12px;
+        transition: transform 0.3s ease
+      }
+
+      .card:hover img {
+        transform: scale(1.02)
+      }
+
+      .title {
+        font-weight: 700;
+        font-size: 20px;
+        margin: 20px 0 10px;
+        color: #0f172a
+      }
+
+      .price {
+        color: #16a34a;
+        font-weight: 700;
+        font-size: 24px
+      }
+
+      .stars {
+        color: #f59e0b;
+        font-size: 16px
+      }
+
+      .card-content {
+        padding: 0 8px
+      }
+
+      .product-badge {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+        background: linear-gradient(90deg, var(--accent), #ff9a39);
+        color: #081024;
+        padding: 6px 12px;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: 14px
+      }
+
+      .discount-badge {
+        position: absolute;
+        top: 24px;
+        left: 24px;
+        background: #ef4444;
+        color: white;
+        padding: 6px 12px;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: 14px
+      }
+
+      footer {
+        background: #0b1220;
+        color: #cbd5e1;
+        padding: 60px 0 28px;
+        margin-top: 80px
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 40px
+      }
+
+      .footer-logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 20px
+      }
+
+      .footer-links h4 {
+        color: #fff;
+        margin: 0 0 20px;
+        font-size: 18px
+      }
+
+      .footer-links ul {
+        list-style: none;
+        padding: 0;
+        margin: 0
+      }
+
+      .footer-links li {
+        margin-bottom: 12px
+      }
+
+      .footer-links a {
+        color: #94a3b8;
+        text-decoration: none;
+        transition: color 0.2s
+      }
+
+      .footer-links a:hover {
+        color: #fff
+      }
+
+      .footer-social {
+        display: flex;
+        gap: 16px;
+        margin-top: 24px
+      }
+
+      .footer-social a {
+        color: #94a3b8;
+        font-size: 20px;
+        transition: color 0.2s
+      }
+
+      .footer-social a:hover {
+        color: #fff
+      }
+
+      .footer-bottom {
+        border-top: 1px solid #1e293b;
+        margin-top: 40px;
+        padding-top: 28px;
+        text-align: center;
+        color: #64748b
+      }
+
+      @media (max-width:768px) {
+        .footer-grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 32px
+        }
+      }
+
+      @media (max-width:480px) {
+        .footer-grid {
+          grid-template-columns: 1fr
+        }
+      }
+
+      @media (max-width:900px) {
+        .hero {
+          flex-direction: column;
+          text-align: center
+        }
+
+        .nav {
+          flex-direction: column;
+          gap: 8px
+        }
+      }
+      /* Admin card enhancements */
+      .admin-card{display:flex;flex-direction:column;gap:14px;padding:18px;border-radius:14px;background:linear-gradient(180deg,#ffffff,#fbfbfb);box-shadow:0 10px 30px rgba(2,6,23,0.06);border:1px solid rgba(2,6,23,0.04)}
+      .admin-header{display:flex;align-items:center;gap:12px}
+      .admin-header .icon{width:52px;height:52px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:22px;color:#081024;background:linear-gradient(90deg,var(--accent),#ff9a39)}
+      .admin-title{font-weight:800;font-size:18px;margin:0}
+      .admin-desc{color:#64748b;font-size:14px}
+      .admin-actions{display:flex;gap:8px;margin-top:8px}
+      .admin-feature-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-top:6px}
+      .admin-feature{background:#fff;padding:10px;border-radius:10px;border:1px solid #eef2f6;color:#0f172a;font-weight:600;font-size:13px;display:flex;align-items:center;gap:8px}
+    </style>
+  </head>
+
+<body>
+<header>
+  <div class="container nav">
+    <!-- LEFT: Logo + Nav -->
+    <div style="display:flex;align-items:center;gap:18px">
+      <div class="logo">
+        <img src="{{ url_for('static', filename='logo.jpg') }}" alt="MyShop Logo">
+        <span>MyShop</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home"><i class="fa-solid fa-house"></i>Home</a></li>
+          <li><a href="#mission"><i class="fa-solid fa-bullseye"></i>Mission</a></li>
+          <li><a href="#products"><i class="fa-solid fa-box"></i>Products</a></li>
+          <li><a href="#contact"><i class="fa-solid fa-envelope"></i>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- RIGHT: Search + Cart + User -->
+    <div class="nav-right">
+      <div style="position:relative">
+        <input type="text" placeholder="Search products">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+
+      <a href="#cart" title="Cart"><i class="fa-solid fa-cart-shopping"></i></a>
+
+      {% if username %}
+        <div class="user-pill">
+          <i class="fa-regular fa-user"></i> {{ username }}
+        </div>
+        <a href="{{ url_for('logout') }}" style="font-weight:600;">Logout</a>
+      {% else %}
+        <a href="{{ url_for('login') }}" style="font-weight:600;">Login</a>
+      {% endif %}
+    </div>
+  </div>
+</header>
+
+  <main class="container">
+    <style>
+      .hero {
+        position: relative;
+        height: 85vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        margin: -24px -24px 0;
+        background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.4));
+      }
+      .hero::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(45deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.4) 100%);
+        z-index: 1;
+      }
+      .hero-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        animation: scale 20s linear infinite alternate;
+      }
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        color: white;
+        text-align: center;
+        max-width: 800px;
+        padding: 0 24px;
+        animation: fadeUp 1s ease-out;
+      }
+      .hero-title {
+        font-size: 3.5rem;
+        margin: 0 0 20px;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        background: linear-gradient(90deg, #fff, #f0f0f0);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 800;
+        line-height: 1.2;
+      }
+      .hero-desc {
+        font-size: 1.25rem;
+        color: rgba(255,255,255,0.95);
+        margin-bottom: 32px;
+        text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+        line-height: 1.6;
+      }
+      .hero-buttons {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+        align-items: center;
+      }
+      .btn.hero-btn {
+        padding: 16px 32px;
+        font-size: 1.1rem;
+        border-radius: 12px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      }
+      .btn.hero-btn::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+        transition: 0.5s;
+      }
+      .btn.hero-btn:hover::before {
+        left: 100%;
+      }
+      .btn.hero-btn.primary {
+        background: linear-gradient(90deg, var(--accent), #ff9a39);
+        box-shadow: 0 4px 15px rgba(255,184,107,0.4);
+      }
+      .btn.hero-btn.secondary {
+        background: rgba(255,255,255,0.1);
+        backdrop-filter: blur(10px);
+        color: white;
+        border: 1px solid rgba(255,255,255,0.2);
+      }
+      .hero-stats {
+        position: absolute;
+        bottom: 40px;
+        left: 0;
+        right: 0;
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        z-index: 2;
+      }
+      .stat-item {
+        text-align: center;
+        color: white;
+        background: rgba(255,255,255,0.1);
+        backdrop-filter: blur(10px);
+        padding: 16px 24px;
+        border-radius: 12px;
+        border: 1px solid rgba(255,255,255,0.1);
+      }
+      .stat-value {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 4px;
+      }
+      .stat-label {
+        font-size: 0.9rem;
+        opacity: 0.9;
+      }
+      @keyframes scale {
+        0% { transform: scale(1); }
+        100% { transform: scale(1.1); }
+      }
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @media (max-width: 768px) {
+        .hero-title {
+          font-size: 2.5rem;
+        }
+        .hero-desc {
+          font-size: 1.1rem;
+        }
+        .hero-stats {
+          flex-wrap: wrap;
+          padding: 0 20px;
+        }
+        .stat-item {
+          flex: 1;
+          min-width: 140px;
+        }
+      }
+    </style>
+    <section id="home" class="hero">
+      <img src="{{ url_for('static', filename='home.jpg') }}" alt="hero background" class="hero-bg">
+      <div class="hero-content">
+        <h1 class="hero-title">Discover Premium Electronics</h1>
+        <p class="hero-desc">Experience the future with our curated collection of cutting-edge electronics and
+          accessories. Where innovation meets exceptional quality.</p>
+        <div class="hero-buttons">
+          <a class="btn hero-btn primary" href="#products">
+            <i class="fa fa-shopping-bag" style="margin-right: 8px;"></i>Explore Products
+          </a>
+          <a class="btn hero-btn secondary" href="#mission">
+            <i class="fa fa-info-circle" style="margin-right: 8px;"></i>Learn More
+          </a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-value">50K+</div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">1000+</div>
+          <div class="stat-label">Premium Products</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">24/7</div>
+          <div class="stat-label">Expert Support</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Stats -->
+    <section style="margin:40px -24px;padding:40px 24px;background:#fff;text-align:center">
+          <div
+        style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px">
+        <div>
+          <div
+            style="font-size:42px;font-weight:700;background:linear-gradient(90deg,var(--accent),#ff9a39);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;margin-bottom:8px">
+            50K+</div>
+          <div style="color:#64748b">Happy Customers</div>
+        </div>
+        <div>
+          <div
+            style="font-size:42px;font-weight:700;background:linear-gradient(90deg,#00b894,#00d4a5);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;margin-bottom:8px">
+            1000+</div>
+          <div style="color:#64748b">Premium Products</div>
+        </div>
+        <div>
+          <div
+            style="font-size:42px;font-weight:700;background:linear-gradient(90deg,#7c3aed,#9f67ff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;margin-bottom:8px">
+            24/7</div>
+          <div style="color:#64748b">Expert Support</div>
+        </div>
+        <div>
+          <div
+            style="font-size:42px;font-weight:700;background:linear-gradient(90deg,#16a34a,#22c55e);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;margin-bottom:8px">
+            99%</div>
+          <div style="color:#64748b">Customer Satisfaction</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission -->
+    <section id="mission" style="margin-top:40px;">
+      <div class="card" style="padding:24px;">
+        <h2 style="margin:0 0 16px;font-size:32px;text-align:center">Our Mission & Values</h2>
+        <p style="color:#61738a; margin:0 0 24px; line-height:1.6;text-align:center">At MyShop our mission is to make
+          technology accessible, reliable and beautiful. We curate and support products that deliver excellent value and
+          user experience.</p>
+
+        <ul
+          style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;list-style:none;padding:0;margin:0">
+          <li
+            style="display:flex;gap:12px;align-items:flex-start;background:#fff;padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.04)">
+            <div style="font-size:22px;color:#ffb86b"><i class="fa-solid fa-bolt"></i></div>
+            <div>
+              <strong>Innovation</strong>
+              <div class="muted" style="font-size:14px">We bring cutting-edge tech solutions that simplify your daily
+                life.</div>
+            </div>
+          </li>
+
+          <li
+            style="display:flex;gap:12px;align-items:flex-start;background:#fff;padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.04)">
+            <div style="font-size:22px;color:#00b894"><i class="fa-solid fa-shield-halved"></i></div>
+            <div>
+              <strong>Trust</strong>
+              <div class="muted" style="font-size:14px">We build lasting relationships through transparency and
+                excellent support.</div>
+            </div>
+          </li>
+
+          <li
+            style="display:flex;gap:12px;align-items:flex-start;background:#fff;padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.04)">
+            <div style="font-size:22px;color:#16a34a"><i class="fa-solid fa-leaf"></i></div>
+            <div>
+              <strong>Sustainability</strong>
+              <div class="muted" style="font-size:14px">Committed to eco-friendly sourcing and reducing environmental
+                impact.</div>
+            </div>
+          </li>
+
+          <li
+            style="display:flex;gap:12px;align-items:flex-start;background:#fff;padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.04)">
+            <div style="font-size:22px;color:#7c3aed"><i class="fa-solid fa-users"></i></div>
+            <div>
+              <strong>Community</strong>
+              <div class="muted" style="font-size:14px">Fostering a vibrant network of tech lovers sharing knowledge and
+                passion.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Admin panel (enhanced card) -->
+    <section id="admin" style="margin-top:18px; display:flex; gap:18px; align-items:flex-start; flex-wrap:wrap">
+      <div style="min-width:260px; max-width:420px; width:100%" class="admin-card">
+        <div class="admin-header">
+          <div class="icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div>
+            <div class="admin-title">Admin Console</div>
+            <div class="admin-desc">Quick access to user, message and product management.</div>
+          </div>
+        </div>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+          {% if messages %}
+            {% for category, message in messages %}
+              <div style="padding:10px; border-radius:8px; margin-bottom:8px; font-weight:600; color:#0b1220; background:rgba(255,184,107,0.12)">{{ message }}</div>
+            {% endfor %}
+          {% endif %}
+        {% endwith %}
+
+        {% if admin_user %}
+          <p style="margin:0 0 6px">Signed in as <strong>{{ admin_user }}</strong></p>
+          <div class="admin-actions">
+            <a href="{{ url_for('admin_dashboard') }}" class="btn" style="background:#eef2ff;color:#10202b">Open Admin Panel</a>
+            <form method="GET" action="{{ url_for('admin_logout') }}" style="margin:0">
+              <button class="btn" style="background:linear-gradient(90deg,#ff9a39,#ffb86b);">Logout</button>
+            </form>
+          </div>
+          <div class="admin-feature-list">
+            <div class="admin-feature"><i class="fa-solid fa-users" style="color:#94a3b8"></i> Manage Users</div>
+            <div class="admin-feature"><i class="fa-solid fa-envelope" style="color:#94a3b8"></i> View Messages</div>
+            <div class="admin-feature"><i class="fa-solid fa-box" style="color:#94a3b8"></i> Manage Products</div>
+            <div class="admin-feature"><i class="fa-solid fa-chart-line" style="color:#94a3b8"></i> Reports</div>
+          </div>
+        {% else %}
+          <p style="margin:0 0 8px;color:#64748b">Sign in with an admin account to access management tools.</p>
+          <form method="POST" action="{{ url_for('admin_login') }}" style="display:flex; flex-direction:column; gap:8px">
+            <input name="admin_username" placeholder="admin username" style="padding:10px;border-radius:8px;border:1px solid #e6eef8">
+            <input name="admin_password" type="password" placeholder="password" style="padding:10px;border-radius:8px;border:1px solid #e6eef8">
+            <div style="display:flex; gap:8px">
+              <button class="btn" type="submit">Sign in as Admin</button>
+              <a href="{{ url_for('admin_login') }}" class="btn" style="background:#f3f4f6;color:#10202b">Open Admin Page</a>
+            </div>
+          </form>
+        {% endif %}
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section style="margin:60px 0">
+      <div style="text-align:center;max-width:600px;margin:0 auto 40px">
+        <h2 style="font-size:36px;margin:0 0 16px">Product Categories</h2>
+        <p style="color:#64748b;line-height:1.6">Browse our wide selection of premium electronics across popular
+          categories.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px">
+        <a href="#" style="text-decoration:none;color:inherit">
+          <div class="card" style="text-align:center;padding:24px">
+            <div style="font-size:40px;color:var(--accent);margin-bottom:16px"><i class="fa-solid fa-mobile-screen"></i>
+            </div>
+            <h3 style="margin:0 0 8px">Smartphones</h3>
+            <p style="color:#64748b;margin:0">Latest mobile devices</p>
+          </div>
+        </a>
+        <a href="#" style="text-decoration:none;color:inherit">
+          <div class="card" style="text-align:center;padding:24px">
+            <div style="font-size:40px;color:#00b894;margin-bottom:16px"><i class="fa-solid fa-laptop"></i></div>
+            <h3 style="margin:0 0 8px">Laptops</h3>
+            <p style="color:#64748b;margin:0">Powerful computers</p>
+          </div>
+        </a>
+        <a href="#" style="text-decoration:none;color:inherit">
+          <div class="card" style="text-align:center;padding:24px">
+            <div style="font-size:40px;color:#7c3aed;margin-bottom:16px"><i class="fa-solid fa-headphones"></i></div>
+            <h3 style="margin:0 0 8px">Audio</h3>
+            <p style="color:#64748b;margin:0">Premium sound</p>
+          </div>
+        </a>
+        <a href="#" style="text-decoration:none;color:inherit">
+          <div class="card" style="text-align:center;padding:24px">
+            <div style="font-size:40px;color:#16a34a;margin-bottom:16px"><i class="fa-solid fa-camera"></i></div>
+            <h3 style="margin:0 0 8px">Cameras</h3>
+            <p style="color:#64748b;margin:0">Capture moments</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products">
+      <div style="text-align:center;max-width:600px;margin:60px auto 40px">
+        <h2 style="font-size:36px;margin:0 0 16px">Featured Products</h2>
+        <p style="color:#64748b;line-height:1.6">Discover our carefully curated selection of premium electronics. Each
+          product is chosen for its quality, innovation, and value.</p>
+      </div>
+      <div class="grid">
+        {% if products and products|length > 0 %}
+        {% for p in products %}
+        <div class="card" style="position:relative">
+          {% if p.is_new %}
+          <div class="product-badge">New Arrival</div>
+          {% endif %}
+          {% if p.discount %}
+          <div class="discount-badge">{{ p.discount }}% OFF</div>
+          {% endif %}
+          {% if p.image %}
+          <img src="{{ url_for('static', filename=p.image) }}" alt="{{ p.name }}">
+          {% else %}
+          <div
+            style="height:280px;display:flex;align-items:center;justify-content:center;background:#f3f4f6;border-radius:12px;color:#94a3b8;font-size:48px">
+            {% if p.icon %}
+            <i class="fa-solid {{ p.icon }}"></i>
+            {% else %}
+            <i class="fa-solid fa-box"></i>
+            {% endif %}
+          </div>
+          {% endif %}
+          <div class="card-content">
+            <div class="title">{{ p.name }}</div>
+            <div style="color:#64748b;font-size:15px;margin-bottom:16px;line-height:1.5">{{ p.description|truncate(80)
+              }}</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+                <span style="color:#64748b;margin-left:8px;font-size:14px">({{ p.reviews|default(24) }})</span>
+              </div>
+              <div class="price">${{ '%.2f'|format(p.price) }}</div>
+            </div>
+            <div style="display:flex;gap:12px">
+              <button class="btn" style="flex:1;display:flex;align-items:center;justify-content:center;gap:8px">
+                <i class="fa-solid fa-cart-plus"></i>
+                Add to Cart
+              </button>
+              <button class="btn" style="padding:14px;background:#eef2ff;color:#4f46e5">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        {% endfor %}
+        {% else %}
+        <!-- fallback static cards if no products in DB -->
+        <div class="card">
+          <img src="{{ url_for('static', filename='product1.jpg') }}" alt="Smartphone XYZ">
+          <div class="title">Smartphone XYZ</div>
+          <div class="price">$499.99</div>
+        </div>
+        {% endif %}
+      </div>
+
+      <div style="text-align:center;margin-top:18px">
+        <button class="btn" style="padding:10px 18px;border-radius:999px">Load more</button>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h2 style="margin-bottom:12px">Contact</h2>
+      <div style="display:flex;gap:18px;flex-wrap:wrap">
+        <form style="flex:1; min-width:260px; display:flex; flex-direction:column; gap:10px">
+          <input type="text" placeholder="Name" style="padding:12px;border-radius:8px;border:1px solid #e6eef8">
+          <input type="email" placeholder="Email" style="padding:12px;border-radius:8px;border:1px solid #e6eef8">
+          <textarea rows="4" placeholder="Message"
+            style="padding:12px;border-radius:8px;border:1px solid #e6eef8"></textarea>
+          <button class="btn" type="button">Send</button>
+        </form>
+
+        <div style="flex:1; min-width:260px">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019650081793!2d-122.40112268468095!3d37.78514907975717!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064d92dfbdf%3A0x4b6f0b5c0c5c29a2!2sGoogle%20San%20Francisco!5e0!3m2!1sen!2sus!4v1635820836502!5m2!1sen!2sus"
+            width="100%" height="260" style="border:0;border-radius:10px;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <img src="{{ url_for('static', filename='logo.jpg') }}" alt="MyShop"
+              style="width:42px; height:42px; border-radius:8px">
+            <span style="font-size:24px; font-weight:700; color:#fff">MyShop</span>
+          </div>
+          <p style="color:#94a3b8; line-height:1.6">Your trusted destination for premium electronics and exceptional
+            customer service. We bring innovation to your doorstep.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#mission">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Track Order</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><i class="fa-solid fa-envelope" style="margin-right:8px"></i> support@myshop.com</li>
+            <li><i class="fa-solid fa-phone" style="margin-right:8px"></i> +1 234 567 890</li>
+            <li><i class="fa-solid fa-location-dot" style="margin-right:8px"></i> 123 Tech Street<br>San Francisco, CA
+              94105</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2025 MyShop. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+
+</html>
