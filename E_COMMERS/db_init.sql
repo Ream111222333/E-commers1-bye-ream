@@ -57,4 +57,6 @@ INSERT IGNORE INTO products (name, price, image, icon, description) VALUES
 ('Noise Cancelling Headphones', 199.99, 'product2.jpg', 'fa-headphones', 'Top-quality noise cancelling headphones'),
 ('Wireless Headphones', 129.99, 'a1.jpg', 'fa-headset', 'Lightweight wireless headset'),
 ('Smartwatch Alpha', 149.99, 'w1.jpg', 'fa-watch-smart', 'Stylish smartwatch with fitness tracking'),
+('Wireless Headphones', 129.99, 'a1.jpg', 'fa-headset', 'Lightweight wireless headset'),
+('Smartphone OD', 149.99, 'p2.jpg', 'fa-clock', 'Affordable phone with solid performance'),
 ('Laptop Pro 15"', 999.99, 'product4.jpg', 'fa-laptop', 'High performance laptop for pros');

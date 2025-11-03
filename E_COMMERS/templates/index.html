@@ -828,75 +828,127 @@
     </section>
 
     <!-- Featured Products -->
-    <section id="products">
-      <div style="text-align:center;max-width:600px;margin:60px auto 40px">
-        <h2 style="font-size:36px;margin:0 0 16px">Featured Products</h2>
-        <p style="color:#64748b;line-height:1.6">Discover our carefully curated selection of premium electronics. Each
-          product is chosen for its quality, innovation, and value.</p>
-      </div>
-      <div class="grid">
-        {% if products and products|length > 0 %}
-        {% for p in products %}
-        <div class="card" style="position:relative">
-          {% if p.is_new %}
-          <div class="product-badge">New Arrival</div>
-          {% endif %}
-          {% if p.discount %}
-          <div class="discount-badge">{{ p.discount }}% OFF</div>
-          {% endif %}
-          {% if p.image %}
-          <img src="{{ url_for('static', filename=p.image) }}" alt="{{ p.name }}">
-          {% else %}
-          <div
-            style="height:280px;display:flex;align-items:center;justify-content:center;background:#f3f4f6;border-radius:12px;color:#94a3b8;font-size:48px">
-            {% if p.icon %}
-            <i class="fa-solid {{ p.icon }}"></i>
-            {% else %}
-            <i class="fa-solid fa-box"></i>
-            {% endif %}
-          </div>
-          {% endif %}
-          <div class="card-content">
-            <div class="title">{{ p.name }}</div>
-            <div style="color:#64748b;font-size:15px;margin-bottom:16px;line-height:1.5">{{ p.description|truncate(80)
-              }}</div>
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
-              <div class="stars">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star-half-stroke"></i>
-                <span style="color:#64748b;margin-left:8px;font-size:14px">({{ p.reviews|default(24) }})</span>
-              </div>
-              <div class="price">${{ '%.2f'|format(p.price) }}</div>
-            </div>
-            <div style="display:flex;gap:12px">
-              <button class="btn" style="flex:1;display:flex;align-items:center;justify-content:center;gap:8px">
-                <i class="fa-solid fa-cart-plus"></i>
-                Add to Cart
-              </button>
-              <button class="btn" style="padding:14px;background:#eef2ff;color:#4f46e5">
-                <i class="fa-regular fa-heart"></i>
-              </button>
-            </div>
-          </div>
-        </div>
-        {% endfor %}
+     
+   <section id="products">
+  <div style="text-align:center;max-width:600px;margin:60px auto 40px">
+    <h2 style="font-size:36px;margin:0 0 16px">Featured Products</h2>
+    <p style="color:#64748b;line-height:1.6">
+      Discover our carefully curated selection of premium electronics. Each
+      product is chosen for its quality, innovation, and value.
+    </p>
+  </div>
+  <div id="product-grid" class="grid">
+    {% if products and products|length > 0 %}
+      {% for p in products %}
+      <div class="card" style="position:relative">
+        {% if p.is_new %}
+        <div class="product-badge">New Arrival</div>
+        {% endif %}
+        {% if p.discount %}
+        <div class="discount-badge">{{ p.discount }}% OFF</div>
+        {% endif %}
+        {% if p.image %}
+        <img src="{{ url_for('static', filename=p.image) }}" alt="{{ p.name }}">
         {% else %}
-        <!-- fallback static cards if no products in DB -->
-        <div class="card">
-          <img src="{{ url_for('static', filename='product1.jpg') }}" alt="Smartphone XYZ">
-          <div class="title">Smartphone XYZ</div>
-          <div class="price">$499.99</div>
+        <div style="height:280px;display:flex;align-items:center;justify-content:center;background:#f3f4f6;border-radius:12px;color:#94a3b8;font-size:48px">
+          {% if p.icon %}
+          <i class="fa-solid {{ p.icon }}"></i>
+          {% else %}
+          <i class="fa-solid fa-box"></i>
+          {% endif %}
         </div>
         {% endif %}
+        <div class="card-content">
+          <div class="title">{{ p.name }}</div>
+          <div style="color:#64748b;font-size:15px;margin-bottom:16px;line-height:1.5">{{ p.description|truncate(80) }}</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span style="color:#64748b;margin-left:8px;font-size:14px">({{ p.reviews|default(24) }})</span>
+            </div>
+            <div class="price">${{ '%.2f'|format(p.price) }}</div>
+          </div>
+          <div style="display:flex;gap:12px">
+            <button class="btn" style="flex:1;display:flex;align-items:center;justify-content:center;gap:8px">
+              <i class="fa-solid fa-cart-plus"></i> Add to Cart
+            </button>
+            <button class="btn" style="padding:14px;background:#eef2ff;color:#4f46e5">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+        </div>
       </div>
+      {% endfor %}
+    {% else %}
+    <div class="card">
+      <img src="{{ url_for('static', filename='product1.jpg') }}" alt="Smartphone XYZ">
+      <div class="title">Smartphone XYZ</div>
+      <div class="price">$499.99</div>
+    </div>
+    {% endif %}
+  </div>
 
-      <div style="text-align:center;margin-top:18px">
-        <button class="btn" style="padding:10px 18px;border-radius:999px">Load more</button>
-      </div>
-    </section>
+  <div id="pagination-controls" style="text-align:center;margin-top:18px">
+    <button id="load-more" class="btn" style="padding:10px 18px;border-radius:999px">Load More</button>
+  </div>
+</section>
+
+<script>
+  let currentPage = 1;
+  const productsPerPage = 5; // Set how many products you want per page
+  let totalPages = {{ total_pages }};  // Total number of pages that will be passed from server-side
+
+  document.getElementById('load-more').addEventListener('click', function() {
+    if (currentPage < totalPages) {
+      currentPage++;
+      loadProducts(currentPage);
+    }
+  });
+
+  function loadProducts(page) {
+    fetch(`/admin/dashboard/products?page=${page}`)
+      .then(response => response.json())
+      .then(data => {
+        const productGrid = document.getElementById('product-grid');
+        
+        // Clear the current products
+        productGrid.innerHTML = '';
+        
+        // Add new products
+        data.products.forEach(product => {
+          const card = document.createElement('div');
+          card.classList.add('card');
+          card.innerHTML = `
+            <div style="position:relative">
+              ${product.is_new ? `<div class="product-badge">New Arrival</div>` : ''}
+              ${product.discount ? `<div class="discount-badge">${product.discount}% OFF</div>` : ''}
+              <img src="${product.image}" alt="${product.name}">
+              <div class="card-content">
+                <div class="title">${product.name}</div>
+                <div style="color:#64748b;font-size:15px;margin-bottom:16px;line-height:1.5">${product.description}</div>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+                  <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <span style="color:#64748b;margin-left:8px;font-size:14px">(${product.reviews})</span>
+                  </div>
+                  <div class="price">$${product.price}</div>
+                </div>
+              </div>
+            </div>
+          `;
+          productGrid.appendChild(card);
+        });
+      });
+  }
+</script>
 
     <section id="contact" style="margin-top:28px">
       <h2 style="margin-bottom:12px">Contact</h2>
@@ -916,7 +968,55 @@
         </div>
       </div>
     </section>
+<form> <!-- Contact Form Section -->
+    <div style="flex:1; min-width:300px; background-color:#ffffff; padding:30px; border-radius:8px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+      <h4 style="font-size:20px; font-weight:600; color:#1e293b; margin-bottom:16px;">Add Message</h4>
+      <form method="POST" action="{{ url_for('admin_add_message') }}" style="display:flex; flex-direction:column; gap:20px;">
+        
+        <!-- User Selection Dropdown -->
+        <div>
+          <label for="user_id" style="font-size:14px; color:#64748b; margin-bottom:6px; display:block;">Send as</label>
+          <select name="user_id" id="user_id" style="width:100%; padding:12px; border-radius:8px; border:1px solid #e0e7ff; font-size:16px; color:#4b5563;">
+            {% if users %}
+              {% for u in users %}
+                <option value="{{ u.id }}">{{ u.username }}{% if u.email %} — {{ u.email }}{% endif %}</option>
+              {% endfor %}
+            {% else %}
+              <option value="">No users available</option>
+            {% endif %}
+          </select>
+        </div>
 
+        <!-- Message Textarea -->
+        <div>
+          <label for="message" style="font-size:14px; color:#64748b; margin-bottom:6px; display:block;">Message Content</label>
+          <textarea name="message" id="message" rows="6" placeholder="Enter your message here..." required 
+            style="width:100%; padding:12px; border-radius:8px; border:1px solid #e0e7ff; font-size:16px; color:#4b5563;"></textarea>
+        </div>
+        
+        <!-- Submit and Cancel Buttons -->
+        <div style="display:flex; justify-content:space-between; gap:12px; margin-top:20px;">
+          <button class="btn primary" type="submit" 
+            style="background-color:#4f46e5; color:white; padding:12px 20px; font-size:16px; border-radius:8px; border:none; cursor:pointer; transition: background-color 0.3s;">
+            <i class="fa fa-paper-plane" style="margin-right:8px"></i> Send Message
+          </button>
+          <a class="btn ghost" href="{{ url_for('admin_dashboard') }}" 
+            style="background-color:#f3f4f6; color:#4f46e5; padding:12px 20px; font-size:16px; border-radius:8px; border:1px solid #e0e7ff; cursor:pointer; text-decoration:none;">
+            Cancel
+          </a>
+        </div>
+      </form>
+      <style>
+  .btn.primary:hover {
+    background-color: #4338ca; /* Darker blue on hover */
+  }
+  
+  .btn.ghost:hover {
+    background-color: #eef2ff; /* Light blue on hover */
+    color: #1e293b;
+  }
+</style>
+    </div>
   </main>
   <footer>
     <div class="container">

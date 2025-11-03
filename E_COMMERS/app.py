@@ -144,6 +144,7 @@ def admin_logout():
     return redirect(url_for('index'))
 
 
+
 # Admin dashboard and actions
 @app.route('/admin/dashboard')
 def admin_dashboard():
@@ -374,6 +375,8 @@ def send_message():
 
     # If GET, redirect to index (the message form is on the index page)
     return redirect(url_for('index'))
+
+
 
 
 
