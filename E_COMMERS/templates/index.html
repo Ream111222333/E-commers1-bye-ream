@@ -13,6 +13,7 @@
     <title>MyShop — Welcome</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
     <style>
       :root {
         --bg: #f6f8fb;
@@ -37,148 +38,149 @@
         margin: 0 auto;
         padding: 24px
       }
-:root {
-      --accent: #4f8ef7;
-      --nav-bg: #0f172a;
-      --nav-text: #cfe4ff;
-    }
 
-    body {
-      margin: 0;
-      font-family: "Poppins", sans-serif;
-      background: #f8fafc;
-    }
+      :root {
+        --accent: #4f8ef7;
+        --nav-bg: #0f172a;
+        --nav-text: #cfe4ff;
+      }
 
-    header {
-      background: var(--nav-bg);
-      position: sticky;
-      top: 0;
-      z-index: 999;
-      padding: 12px 5%;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
-    }
+      body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: #f8fafc;
+      }
 
-    .container.nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
+      header {
+        background: var(--nav-bg);
+        position: sticky;
+        top: 0;
+        z-index: 999;
+        padding: 12px 5%;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      }
 
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .logo img {
-      width: 36px;
-      height: 36px;
-      border-radius: 8px;
-      object-fit: cover;
-    }
-
-    .logo span {
-      font-weight: 700;
-      font-size: 20px;
-      color: var(--accent);
-    }
-
-    nav ul {
-      display: flex;
-      gap: 22px;
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    nav ul li a {
-      color: var(--nav-text);
-      text-decoration: none;
-      font-weight: 600;
-      transition: color 0.3s ease;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    nav ul li a:hover {
-      color: var(--accent);
-    }
-
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .nav-right input {
-      padding: 8px 36px 8px 12px;
-      border-radius: 999px;
-      border: none;
-      background: #fff;
-      min-width: 220px;
-      outline: none;
-      font-size: 14px;
-    }
-
-    .nav-right input:focus {
-      box-shadow: 0 0 0 2px var(--accent);
-    }
-
-    .nav-right i.fa-magnifying-glass {
-      position: relative;
-      left: -34px;
-      color: #94a3b8;
-      cursor: pointer;
-    }
-
-    .nav-right a {
-      color: #fff;
-      text-decoration: none;
-      font-size: 18px;
-      transition: color 0.3s;
-    }
-
-    .nav-right a:hover {
-      color: var(--accent);
-    }
-
-    .user-pill {
-      background: rgba(255, 255, 255, 0.08);
-      padding: 8px 12px;
-      border-radius: 999px;
-      color: #e6eef8;
-      font-weight: 500;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    /* 🔹 Responsive Navbar (mobile/tablet) */
-    @media (max-width: 768px) {
       .container.nav {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .logo img {
+        width: 36px;
+        height: 36px;
+        border-radius: 8px;
+        object-fit: cover;
+      }
+
+      .logo span {
+        font-weight: 700;
+        font-size: 20px;
+        color: var(--accent);
       }
 
       nav ul {
-        justify-content: space-around;
-        flex-wrap: wrap;
-        gap: 12px;
+        display: flex;
+        gap: 22px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      nav ul li a {
+        color: var(--nav-text);
+        text-decoration: none;
+        font-weight: 600;
+        transition: color 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      nav ul li a:hover {
+        color: var(--accent);
       }
 
       .nav-right {
-        justify-content: center;
-        flex-wrap: wrap;
+        display: flex;
+        align-items: center;
+        gap: 14px;
       }
 
       .nav-right input {
-        min-width: 100%;
+        padding: 8px 36px 8px 12px;
+        border-radius: 999px;
+        border: none;
+        background: #fff;
+        min-width: 220px;
+        outline: none;
+        font-size: 14px;
       }
-    }
+
+      .nav-right input:focus {
+        box-shadow: 0 0 0 2px var(--accent);
+      }
+
+      .nav-right i.fa-magnifying-glass {
+        position: relative;
+        left: -34px;
+        color: #94a3b8;
+        cursor: pointer;
+      }
+
+      .nav-right a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 18px;
+        transition: color 0.3s;
+      }
+
+      .nav-right a:hover {
+        color: var(--accent);
+      }
+
+      .user-pill {
+        background: rgba(255, 255, 255, 0.08);
+        padding: 8px 12px;
+        border-radius: 999px;
+        color: #e6eef8;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      /* 🔹 Responsive Navbar (mobile/tablet) */
+      @media (max-width: 768px) {
+        .container.nav {
+          flex-direction: column;
+          align-items: stretch;
+          gap: 12px;
+        }
+
+        nav ul {
+          justify-content: space-around;
+          flex-wrap: wrap;
+          gap: 12px;
+        }
+
+        .nav-right {
+          justify-content: center;
+          flex-wrap: wrap;
+        }
+
+        .nav-right input {
+          min-width: 100%;
+        }
+      }
 
       .hero {
         position: relative;
@@ -419,57 +421,115 @@
           gap: 8px
         }
       }
+
       /* Admin card enhancements */
-      .admin-card{display:flex;flex-direction:column;gap:14px;padding:18px;border-radius:14px;background:linear-gradient(180deg,#ffffff,#fbfbfb);box-shadow:0 10px 30px rgba(2,6,23,0.06);border:1px solid rgba(2,6,23,0.04)}
-      .admin-header{display:flex;align-items:center;gap:12px}
-      .admin-header .icon{width:52px;height:52px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:22px;color:#081024;background:linear-gradient(90deg,var(--accent),#ff9a39)}
-      .admin-title{font-weight:800;font-size:18px;margin:0}
-      .admin-desc{color:#64748b;font-size:14px}
-      .admin-actions{display:flex;gap:8px;margin-top:8px}
-      .admin-feature-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-top:6px}
-      .admin-feature{background:#fff;padding:10px;border-radius:10px;border:1px solid #eef2f6;color:#0f172a;font-weight:600;font-size:13px;display:flex;align-items:center;gap:8px}
+      .admin-card {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        padding: 18px;
+        border-radius: 14px;
+        background: linear-gradient(180deg, #ffffff, #fbfbfb);
+        box-shadow: 0 10px 30px rgba(2, 6, 23, 0.06);
+        border: 1px solid rgba(2, 6, 23, 0.04)
+      }
+
+      .admin-header {
+        display: flex;
+        align-items: center;
+        gap: 12px
+      }
+
+      .admin-header .icon {
+        width: 52px;
+        height: 52px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        color: #081024;
+        background: linear-gradient(90deg, var(--accent), #ff9a39)
+      }
+
+      .admin-title {
+        font-weight: 800;
+        font-size: 18px;
+        margin: 0
+      }
+
+      .admin-desc {
+        color: #64748b;
+        font-size: 14px
+      }
+
+      .admin-actions {
+        display: flex;
+        gap: 8px;
+        margin-top: 8px
+      }
+
+      .admin-feature-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 8px;
+        margin-top: 6px
+      }
+
+      .admin-feature {
+        background: #fff;
+        padding: 10px;
+        border-radius: 10px;
+        border: 1px solid #eef2f6;
+        color: #0f172a;
+        font-weight: 600;
+        font-size: 13px;
+        display: flex;
+        align-items: center;
+        gap: 8px
+      }
     </style>
   </head>
 
 <body>
-<header>
-  <div class="container nav">
-    <!-- LEFT: Logo + Nav -->
-    <div style="display:flex;align-items:center;gap:18px">
-      <div class="logo">
-        <img src="{{ url_for('static', filename='logo.jpg') }}" alt="MyShop Logo">
-        <span>MyShop</span>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="#home"><i class="fa-solid fa-house"></i>Home</a></li>
-          <li><a href="#mission"><i class="fa-solid fa-bullseye"></i>Mission</a></li>
-          <li><a href="#products"><i class="fa-solid fa-box"></i>Products</a></li>
-          <li><a href="#contact"><i class="fa-solid fa-envelope"></i>Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-
-    <!-- RIGHT: Search + Cart + User -->
-    <div class="nav-right">
-      <div style="position:relative">
-        <input type="text" placeholder="Search products">
-        <i class="fa-solid fa-magnifying-glass"></i>
+  <header>
+    <div class="container nav">
+      <!-- LEFT: Logo + Nav -->
+      <div style="display:flex;align-items:center;gap:18px">
+        <div class="logo">
+          <img src="{{ url_for('static', filename='logo.jpg') }}" alt="MyShop Logo">
+          <span>MyShop</span>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#home"><i class="fa-solid fa-house"></i>Home</a></li>
+            <li><a href="#mission"><i class="fa-solid fa-bullseye"></i>Mission</a></li>
+            <li><a href="#products"><i class="fa-solid fa-box"></i>Products</a></li>
+            <li><a href="#contact"><i class="fa-solid fa-envelope"></i>Contact</a></li>
+          </ul>
+        </nav>
       </div>
 
-      <a href="#cart" title="Cart"><i class="fa-solid fa-cart-shopping"></i></a>
+      <!-- RIGHT: Search + Cart + User -->
+      <div class="nav-right">
+        <div style="position:relative">
+          <input type="text" placeholder="Search products">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
 
-      {% if username %}
+        <a href="#cart" title="Cart"><i class="fa-solid fa-cart-shopping"></i></a>
+
+        {% if username %}
         <div class="user-pill">
           <i class="fa-regular fa-user"></i> {{ username }}
         </div>
         <a href="{{ url_for('logout') }}" style="font-weight:600;">Logout</a>
-      {% else %}
+        {% else %}
         <a href="{{ url_for('login') }}" style="font-weight:600;">Login</a>
-      {% endif %}
+        {% endif %}
+      </div>
     </div>
-  </div>
-</header>
+  </header>
 
   <main class="container">
     <style>
@@ -481,8 +541,9 @@
         justify-content: center;
         overflow: hidden;
         margin: -24px -24px 0;
-        background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.4));
+        background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4));
       }
+
       .hero::after {
         content: "";
         position: absolute;
@@ -490,9 +551,10 @@
         left: 0;
         right: 0;
         bottom: 0;
-        background: linear-gradient(45deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.4) 100%);
+        background: linear-gradient(45deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.4) 100%);
         z-index: 1;
       }
+
       .hero-bg {
         position: absolute;
         top: 0;
@@ -502,6 +564,7 @@
         object-fit: cover;
         animation: scale 20s linear infinite alternate;
       }
+
       .hero-content {
         position: relative;
         z-index: 2;
@@ -511,10 +574,11 @@
         padding: 0 24px;
         animation: fadeUp 1s ease-out;
       }
+
       .hero-title {
         font-size: 3.5rem;
         margin: 0 0 20px;
-        text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
         background: linear-gradient(90deg, #fff, #f0f0f0);
         -webkit-background-clip: text;
         background-clip: text;
@@ -522,19 +586,22 @@
         font-weight: 800;
         line-height: 1.2;
       }
+
       .hero-desc {
         font-size: 1.25rem;
-        color: rgba(255,255,255,0.95);
+        color: rgba(255, 255, 255, 0.95);
         margin-bottom: 32px;
-        text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
         line-height: 1.6;
       }
+
       .hero-buttons {
         display: flex;
         gap: 16px;
         justify-content: center;
         align-items: center;
       }
+
       .btn.hero-btn {
         padding: 16px 32px;
         font-size: 1.1rem;
@@ -543,6 +610,7 @@
         position: relative;
         overflow: hidden;
       }
+
       .btn.hero-btn::before {
         content: "";
         position: absolute;
@@ -550,22 +618,26 @@
         left: -100%;
         width: 100%;
         height: 100%;
-        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
         transition: 0.5s;
       }
+
       .btn.hero-btn:hover::before {
         left: 100%;
       }
+
       .btn.hero-btn.primary {
         background: linear-gradient(90deg, var(--accent), #ff9a39);
-        box-shadow: 0 4px 15px rgba(255,184,107,0.4);
+        box-shadow: 0 4px 15px rgba(255, 184, 107, 0.4);
       }
+
       .btn.hero-btn.secondary {
-        background: rgba(255,255,255,0.1);
+        background: rgba(255, 255, 255, 0.1);
         backdrop-filter: blur(10px);
         color: white;
-        border: 1px solid rgba(255,255,255,0.2);
+        border: 1px solid rgba(255, 255, 255, 0.2);
       }
+
       .hero-stats {
         position: absolute;
         bottom: 40px;
@@ -576,49 +648,64 @@
         gap: 40px;
         z-index: 2;
       }
+
       .stat-item {
         text-align: center;
         color: white;
-        background: rgba(255,255,255,0.1);
+        background: rgba(255, 255, 255, 0.1);
         backdrop-filter: blur(10px);
         padding: 16px 24px;
         border-radius: 12px;
-        border: 1px solid rgba(255,255,255,0.1);
+        border: 1px solid rgba(255, 255, 255, 0.1);
       }
+
       .stat-value {
         font-size: 1.5rem;
         font-weight: 700;
         margin-bottom: 4px;
       }
+
       .stat-label {
         font-size: 0.9rem;
         opacity: 0.9;
       }
+
       @keyframes scale {
-        0% { transform: scale(1); }
-        100% { transform: scale(1.1); }
+        0% {
+          transform: scale(1);
+        }
+
+        100% {
+          transform: scale(1.1);
+        }
       }
+
       @keyframes fadeUp {
         from {
           opacity: 0;
           transform: translateY(20px);
         }
+
         to {
           opacity: 1;
           transform: translateY(0);
         }
       }
+
       @media (max-width: 768px) {
         .hero-title {
           font-size: 2.5rem;
         }
+
         .hero-desc {
           font-size: 1.1rem;
         }
+
         .hero-stats {
           flex-wrap: wrap;
           padding: 0 20px;
         }
+
         .stat-item {
           flex: 1;
           min-width: 140px;
@@ -658,7 +745,7 @@
 
     <!-- Brand Stats -->
     <section style="margin:40px -24px;padding:40px 24px;background:#fff;text-align:center">
-          <div
+      <div
         style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px">
         <div>
           <div
@@ -752,37 +839,43 @@
         </div>
 
         {% with messages = get_flashed_messages(with_categories=true) %}
-          {% if messages %}
-            {% for category, message in messages %}
-              <div style="padding:10px; border-radius:8px; margin-bottom:8px; font-weight:600; color:#0b1220; background:rgba(255,184,107,0.12)">{{ message }}</div>
-            {% endfor %}
-          {% endif %}
+        {% if messages %}
+        {% for category, message in messages %}
+        <div
+          style="padding:10px; border-radius:8px; margin-bottom:8px; font-weight:600; color:#0b1220; background:rgba(255,184,107,0.12)">
+          {{ message }}</div>
+        {% endfor %}
+        {% endif %}
         {% endwith %}
 
         {% if admin_user %}
-          <p style="margin:0 0 6px">Signed in as <strong>{{ admin_user }}</strong></p>
-          <div class="admin-actions">
-            <a href="{{ url_for('admin_dashboard') }}" class="btn" style="background:#eef2ff;color:#10202b">Open Admin Panel</a>
-            <form method="GET" action="{{ url_for('admin_logout') }}" style="margin:0">
-              <button class="btn" style="background:linear-gradient(90deg,#ff9a39,#ffb86b);">Logout</button>
-            </form>
-          </div>
-          <div class="admin-feature-list">
-            <div class="admin-feature"><i class="fa-solid fa-users" style="color:#94a3b8"></i> Manage Users</div>
-            <div class="admin-feature"><i class="fa-solid fa-envelope" style="color:#94a3b8"></i> View Messages</div>
-            <div class="admin-feature"><i class="fa-solid fa-box" style="color:#94a3b8"></i> Manage Products</div>
-            <div class="admin-feature"><i class="fa-solid fa-chart-line" style="color:#94a3b8"></i> Reports</div>
-          </div>
-        {% else %}
-          <p style="margin:0 0 8px;color:#64748b">Sign in with an admin account to access management tools.</p>
-          <form method="POST" action="{{ url_for('admin_login') }}" style="display:flex; flex-direction:column; gap:8px">
-            <input name="admin_username" placeholder="admin username" style="padding:10px;border-radius:8px;border:1px solid #e6eef8">
-            <input name="admin_password" type="password" placeholder="password" style="padding:10px;border-radius:8px;border:1px solid #e6eef8">
-            <div style="display:flex; gap:8px">
-              <button class="btn" type="submit">Sign in as Admin</button>
-              <a href="{{ url_for('admin_login') }}" class="btn" style="background:#f3f4f6;color:#10202b">Open Admin Page</a>
-            </div>
+        <p style="margin:0 0 6px">Signed in as <strong>{{ admin_user }}</strong></p>
+        <div class="admin-actions">
+          <a href="{{ url_for('admin_dashboard') }}" class="btn" style="background:#eef2ff;color:#10202b">Open Admin
+            Panel</a>
+          <form method="GET" action="{{ url_for('admin_logout') }}" style="margin:0">
+            <button class="btn" style="background:linear-gradient(90deg,#ff9a39,#ffb86b);">Logout</button>
           </form>
+        </div>
+        <div class="admin-feature-list">
+          <div class="admin-feature"><i class="fa-solid fa-users" style="color:#94a3b8"></i> Manage Users</div>
+          <div class="admin-feature"><i class="fa-solid fa-envelope" style="color:#94a3b8"></i> View Messages</div>
+          <div class="admin-feature"><i class="fa-solid fa-box" style="color:#94a3b8"></i> Manage Products</div>
+          <div class="admin-feature"><i class="fa-solid fa-chart-line" style="color:#94a3b8"></i> Reports</div>
+        </div>
+        {% else %}
+        <p style="margin:0 0 8px;color:#64748b">Sign in with an admin account to access management tools.</p>
+        <form method="POST" action="{{ url_for('admin_login') }}" style="display:flex; flex-direction:column; gap:8px">
+          <input name="admin_username" placeholder="admin username"
+            style="padding:10px;border-radius:8px;border:1px solid #e6eef8">
+          <input name="admin_password" type="password" placeholder="password"
+            style="padding:10px;border-radius:8px;border:1px solid #e6eef8">
+          <div style="display:flex; gap:8px">
+            <button class="btn" type="submit">Sign in as Admin</button>
+            <a href="{{ url_for('admin_login') }}" class="btn" style="background:#f3f4f6;color:#10202b">Open Admin
+              Page</a>
+          </div>
+        </form>
         {% endif %}
       </div>
     </section>
@@ -828,101 +921,110 @@
     </section>
 
     <!-- Featured Products -->
-     
-   <section id="products">
-  <div style="text-align:center;max-width:600px;margin:60px auto 40px">
-    <h2 style="font-size:36px;margin:0 0 16px">Featured Products</h2>
-    <p style="color:#64748b;line-height:1.6">
-      Discover our carefully curated selection of premium electronics. Each
-      product is chosen for its quality, innovation, and value.
-    </p>
-  </div>
-  <div id="product-grid" class="grid">
-    {% if products and products|length > 0 %}
-      {% for p in products %}
-      <div class="card" style="position:relative">
-        {% if p.is_new %}
-        <div class="product-badge">New Arrival</div>
-        {% endif %}
-        {% if p.discount %}
-        <div class="discount-badge">{{ p.discount }}% OFF</div>
-        {% endif %}
-        {% if p.image %}
-        <img src="{{ url_for('static', filename=p.image) }}" alt="{{ p.name }}">
-        {% else %}
-        <div style="height:280px;display:flex;align-items:center;justify-content:center;background:#f3f4f6;border-radius:12px;color:#94a3b8;font-size:48px">
-          {% if p.icon %}
-          <i class="fa-solid {{ p.icon }}"></i>
-          {% else %}
-          <i class="fa-solid fa-box"></i>
-          {% endif %}
-        </div>
-        {% endif %}
-        <div class="card-content">
-          <div class="title">{{ p.name }}</div>
-          <div style="color:#64748b;font-size:15px;margin-bottom:16px;line-height:1.5">{{ p.description|truncate(80) }}</div>
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
-            <div class="stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star-half-stroke"></i>
-              <span style="color:#64748b;margin-left:8px;font-size:14px">({{ p.reviews|default(24) }})</span>
-            </div>
-            <div class="price">${{ '%.2f'|format(p.price) }}</div>
-          </div>
-          <div style="display:flex;gap:12px">
-            <button class="btn" style="flex:1;display:flex;align-items:center;justify-content:center;gap:8px">
-              <i class="fa-solid fa-cart-plus"></i> Add to Cart
-            </button>
-            <button class="btn" style="padding:14px;background:#eef2ff;color:#4f46e5">
-              <i class="fa-regular fa-heart"></i>
-            </button>
-          </div>
-        </div>
+
+    <section id="products">
+      <div style="text-align:center;max-width:600px;margin:60px auto 40px">
+        <h2 style="font-size:36px;margin:0 0 16px">Featured Products</h2>
+        <p style="color:#64748b;line-height:1.6">
+          Discover our carefully curated selection of premium electronics. Each
+          product is chosen for its quality, innovation, and value.
+        </p>
       </div>
-      {% endfor %}
-    {% else %}
-    <div class="card">
-      <img src="{{ url_for('static', filename='product1.jpg') }}" alt="Smartphone XYZ">
-      <div class="title">Smartphone XYZ</div>
-      <div class="price">$499.99</div>
-    </div>
-    {% endif %}
-  </div>
+      <div id="product-grid" class="grid">
+        {% if products and products|length > 0 %}
+        {% for p in products %}
+        <div class="card" style="position:relative">
+          {% if p.is_new %}
+          <div class="product-badge">New Arrival</div>
+          {% endif %}
+          {% if p.discount %}
+          <div class="discount-badge">{{ p.discount }}% OFF</div>
+          {% endif %}
+          {% if p.image %}
+          <img src="{{ url_for('static', filename=p.image) }}" alt="{{ p.name }}">
+          {% else %}
+          <div
+            style="height:280px;display:flex;align-items:center;justify-content:center;background:#f3f4f6;border-radius:12px;color:#94a3b8;font-size:48px">
+            {% if p.icon %}
+            <i class="fa-solid {{ p.icon }}"></i>
+            {% else %}
+            <i class="fa-solid fa-box"></i>
+            {% endif %}
+          </div>
+          {% endif %}
+          <div class="card-content">
+            <div class="title">{{ p.name }}</div>
+            <div style="color:#64748b;font-size:15px;margin-bottom:16px;line-height:1.5">{{ p.description|truncate(80)
+              }}</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+                <span style="color:#64748b;margin-left:8px;font-size:14px">({{ p.reviews|default(24) }})</span>
+              </div>
+              <div class="price">${{ '%.2f'|format(p.price) }}</div>
+            </div>
+            <div style="display:flex;gap:12px">
+  <button class="btn add-to-cart" data-id="{{ p.id }}"
+    style="flex:1;display:flex;align-items:center;justify-content:center;gap:8px">
+    <a href="{{ url_for('admin_dashboard') }}" 
+       style="text-decoration:none;color:inherit;display:flex;align-items:center;gap:8px">
+      <i class="fa-solid fa-cart-plus"></i> Add to Cart
+    </a>
+  </button>
 
-  <div id="pagination-controls" style="text-align:center;margin-top:18px">
-    <button id="load-more" class="btn" style="padding:10px 18px;border-radius:999px">Load More</button>
-  </div>
-</section>
+  <button class="btn" style="padding:14px;background:#eef2ff;color:#4f46e5">
+    <i class="fa-regular fa-heart"></i>
+  </button>
+</div>
 
-<script>
-  let currentPage = 1;
-  const productsPerPage = 5; // Set how many products you want per page
-  let totalPages = {{ total_pages }};  // Total number of pages that will be passed from server-side
+          </div>
+        </div>
+        {% endfor %}
+        {% else %}
+        <div class="card">
+          <img src="{{ url_for('static', filename='product1.jpg') }}" alt="Smartphone XYZ">
+          <div class="title">Smartphone XYZ</div>
+          <div class="price">$499.99</div>
+        </div>
+        {% endif %}
+      </div>
 
-  document.getElementById('load-more').addEventListener('click', function() {
-    if (currentPage < totalPages) {
-      currentPage++;
-      loadProducts(currentPage);
-    }
-  });
+      <div id="pagination-controls" style="text-align:center;margin-top:18px">
+        <button id="load-more" url_for('/admin/add_product') class="btn"
+          style="padding:10px 18px;border-radius:999px">Load More</button>
+      </div>
+    </section>
 
-  function loadProducts(page) {
-    fetch(`/admin/dashboard/products?page=${page}`)
-      .then(response => response.json())
-      .then(data => {
-        const productGrid = document.getElementById('product-grid');
-        
-        // Clear the current products
-        productGrid.innerHTML = '';
-        
-        // Add new products
-        data.products.forEach(product => {
-          const card = document.createElement('div');
-          card.classList.add('card');
-          card.innerHTML = `
+    <script>
+      let currentPage = 1;
+      const productsPerPage = 5; // Set how many products you want per page
+      let totalPages = { total_pages };  // Total number of pages that will be passed from server-side
+
+      document.getElementById('load-more').addEventListener('click', function () {
+        if (currentPage < totalPages) {
+          currentPage++;
+          loadProducts(currentPage);
+        }
+      });
+
+      function loadProducts(page) {
+        fetch(`/admin/dashboard/products?page=${page}`)
+          .then(response => response.json())
+          .then(data => {
+            const productGrid = document.getElementById('product-grid');
+
+            // Clear the current products
+            productGrid.innerHTML = '';
+
+            // Add new products
+            data.products.forEach(product => {
+              const card = document.createElement('div');
+              card.classList.add('card');
+              card.innerHTML = `
             <div style="position:relative">
               ${product.is_new ? `<div class="product-badge">New Arrival</div>` : ''}
               ${product.discount ? `<div class="discount-badge">${product.discount}% OFF</div>` : ''}
@@ -944,11 +1046,11 @@
               </div>
             </div>
           `;
-          productGrid.appendChild(card);
-        });
-      });
-  }
-</script>
+              productGrid.appendChild(card);
+            });
+          });
+      }
+    </script>
 
     <section id="contact" style="margin-top:28px">
       <h2 style="margin-bottom:12px">Contact</h2>
@@ -968,55 +1070,62 @@
         </div>
       </div>
     </section>
-<form> <!-- Contact Form Section -->
-    <div style="flex:1; min-width:300px; background-color:#ffffff; padding:30px; border-radius:8px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
-      <h4 style="font-size:20px; font-weight:600; color:#1e293b; margin-bottom:16px;">Add Message</h4>
-      <form method="POST" action="{{ url_for('admin_add_message') }}" style="display:flex; flex-direction:column; gap:20px;">
-        
-        <!-- User Selection Dropdown -->
-        <div>
-          <label for="user_id" style="font-size:14px; color:#64748b; margin-bottom:6px; display:block;">Send as</label>
-          <select name="user_id" id="user_id" style="width:100%; padding:12px; border-radius:8px; border:1px solid #e0e7ff; font-size:16px; color:#4b5563;">
-            {% if users %}
-              {% for u in users %}
-                <option value="{{ u.id }}">{{ u.username }}{% if u.email %} — {{ u.email }}{% endif %}</option>
-              {% endfor %}
-            {% else %}
-              <option value="">No users available</option>
-            {% endif %}
-          </select>
-        </div>
+    <form> <!-- Contact Form Section -->
+      <div
+        style="flex:1; min-width:300px; background-color:#ffffff; padding:30px; border-radius:8px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+        <h4 style="font-size:20px; font-weight:600; color:#1e293b; margin-bottom:16px;">Add Message</h4>
+        <form method="POST" action="{{ url_for('admin_add_message') }}"
+          style="display:flex; flex-direction:column; gap:20px;">
 
-        <!-- Message Textarea -->
-        <div>
-          <label for="message" style="font-size:14px; color:#64748b; margin-bottom:6px; display:block;">Message Content</label>
-          <textarea name="message" id="message" rows="6" placeholder="Enter your message here..." required 
-            style="width:100%; padding:12px; border-radius:8px; border:1px solid #e0e7ff; font-size:16px; color:#4b5563;"></textarea>
-        </div>
-        
-        <!-- Submit and Cancel Buttons -->
-        <div style="display:flex; justify-content:space-between; gap:12px; margin-top:20px;">
-          <button class="btn primary" type="submit" 
-            style="background-color:#4f46e5; color:white; padding:12px 20px; font-size:16px; border-radius:8px; border:none; cursor:pointer; transition: background-color 0.3s;">
-            <i class="fa fa-paper-plane" style="margin-right:8px"></i> Send Message
-          </button>
-          <a class="btn ghost" href="{{ url_for('admin_dashboard') }}" 
-            style="background-color:#f3f4f6; color:#4f46e5; padding:12px 20px; font-size:16px; border-radius:8px; border:1px solid #e0e7ff; cursor:pointer; text-decoration:none;">
-            Cancel
-          </a>
-        </div>
-      </form>
-      <style>
-  .btn.primary:hover {
-    background-color: #4338ca; /* Darker blue on hover */
-  }
-  
-  .btn.ghost:hover {
-    background-color: #eef2ff; /* Light blue on hover */
-    color: #1e293b;
-  }
-</style>
-    </div>
+          <!-- User Selection Dropdown -->
+          <div>
+            <label for="user_id" style="font-size:14px; color:#64748b; margin-bottom:6px; display:block;">Send
+              as</label>
+            <select name="user_id" id="user_id"
+              style="width:100%; padding:12px; border-radius:8px; border:1px solid #e0e7ff; font-size:16px; color:#4b5563;">
+              {% if users %}
+              {% for u in users %}
+              <option value="{{ u.id }}">{{ u.username }}{% if u.email %} — {{ u.email }}{% endif %}</option>
+              {% endfor %}
+              {% else %}
+              <option value="">No users available</option>
+              {% endif %}
+            </select>
+          </div>
+
+          <!-- Message Textarea -->
+          <div>
+            <label for="message" style="font-size:14px; color:#64748b; margin-bottom:6px; display:block;">Message
+              Content</label>
+            <textarea name="message" id="message" rows="6" placeholder="Enter your message here..." required
+              style="width:100%; padding:12px; border-radius:8px; border:1px solid #e0e7ff; font-size:16px; color:#4b5563;"></textarea>
+          </div>
+
+          <!-- Submit and Cancel Buttons -->
+          <div style="display:flex; justify-content:space-between; gap:12px; margin-top:20px;">
+            <button class="btn primary" type="submit"
+              style="background-color:#4f46e5; color:white; padding:12px 20px; font-size:16px; border-radius:8px; border:none; cursor:pointer; transition: background-color 0.3s;">
+              <i class="fa fa-paper-plane" style="margin-right:8px"></i> Send Message
+            </button>
+            <a class="btn ghost" href="{{ url_for('admin_dashboard') }}"
+              style="background-color:#f3f4f6; color:#4f46e5; padding:12px 20px; font-size:16px; border-radius:8px; border:1px solid #e0e7ff; cursor:pointer; text-decoration:none;">
+              Cancel
+            </a>
+          </div>
+        </form>
+        <style>
+          .btn.primary:hover {
+            background-color: #4338ca;
+            /* Darker blue on hover */
+          }
+
+          .btn.ghost:hover {
+            background-color: #eef2ff;
+            /* Light blue on hover */
+            color: #1e293b;
+          }
+        </style>
+      </div>
   </main>
   <footer>
     <div class="container">

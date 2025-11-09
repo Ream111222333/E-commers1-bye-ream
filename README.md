@@ -20,7 +20,7 @@ E-commers-ream/
 │ ├── admin_dashboard.html
 │ ├── admin_login.html
 │ ├── message.html
-│ ├── send_message.html
+│
 │
 ├── static/ # Static files (CSS, JS, images)
 │ └── css/
@@ -71,5 +71,6 @@ python app.py
 Your Name
 📧 your.email@example.com
 
-🌐 GitHub
+🌐 GitHub 
+https://github.com/Ream111222333/E-commers1-bye-ream.git
 

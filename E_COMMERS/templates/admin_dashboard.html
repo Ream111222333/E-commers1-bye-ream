@@ -341,18 +341,18 @@
               {% for user in users %}
               <tr data-user-id="{{ user['id'] }}" style="border-bottom: 1px solid #ddd;">
                 <td style="padding:12px;">{{ user['id'] }}</td>
-                <td style="padding:12px;">{{ user['name'] }}</td>
+                <td style="padding:12px;">{{ user['username'] }}</td>
                 <td style="padding:12px;">{{ user['password'] }}</td>
                 <td style="padding:12px;">${{ "%.2f"|format(user['price']) }}</td>
                 <td style="padding:12px; text-align:center; display:flex; justify-content:center; gap:6px;">
                   <button class="btn btn-view"
                     style="background:#28a745; color:#fff; border:none; padding:6px 12px; border-radius:6px; cursor:pointer;"
-                    onclick="viewUser({{ user['id'] }})">
+                    onclick="viewUser( user['id'] )">
                     <i class="fa fa-eye"></i> View
                   </button>
                   <button class="btn btn-delete"
                     style="background:#dc3545; color:#fff; border:none; padding:6px 12px; border-radius:6px; cursor:pointer;"
-                    onclick="deleteUser({{ user['id'] }})">
+                    onclick="deleteUser( user['id'] )">
                     <i class="fa fa-trash"></i> Delete
                   </button>
                 </td>
